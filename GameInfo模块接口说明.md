@@ -100,10 +100,12 @@
 * http//domain/gameinfo/newgameserver
 
 `返回示例(json)`:
->{"data":[{"gid":3,"gtag":"lqzg","gname":"龙骑战歌"},{"gid":2,"gtag":"gjqt","gname":"古剑奇谭"},{"gid":1,"gtag":"fyws","gname":"风云无双"}],"status":1}
+>{"data":[{"gid":1,"sname":"3333","gname":"风云无双","sid":3},{"gid":2,"sname":"2222","gname":"古剑奇谭","sid":2}],"status":1}
 
 `返回参数`:
 * status: int类型，返回0失败1成功
+* gid: int类型，返回游戏id
+* gname: string类型，返回游戏名
 * sid: int类型，返回服务器id
 * sname: string类型，返回服务器名称
-* surl: string类型，返回服务器url
+
