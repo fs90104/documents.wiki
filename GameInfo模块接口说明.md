@@ -26,4 +26,8 @@
 }
 
 `返回字段说明`:
+* status: int类型，返回0失败1成功
+* gname：string类型，返回游戏名
+* gid：int类型，返回游戏id
+* gtag：string类型，返回游戏标示
 
