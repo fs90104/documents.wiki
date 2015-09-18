@@ -109,3 +109,27 @@
 * sid: int类型，返回服务器id
 * sname: string类型，返回服务器名称
 
+### 2、游戏服务器列表
+
+`说明`:
+
+* 查询游戏服务器列表
+
+`请求方式`:
+
+* post
+
+`URL`:
+
+* http//domain/gameinfo/recentserver
+
+`返回示例(json)`:
+>{"data":[{"gid":1,"sname":"3333","gname":"风云无双","sid":3},{"gid":2,"sname":"2222","gname":"古剑奇谭","sid":2}],"status":1}
+
+`返回参数`:
+* status: int类型，返回0失败1成功
+* gid: int类型，返回游戏id
+* gname: string类型，返回游戏名
+* sid: int类型，返回服务器id
+* sname: string类型，返回服务器名称
+
